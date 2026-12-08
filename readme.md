@@ -48,6 +48,7 @@
 ## Artificial Intelligence
 
 - [zamia-ai](https://github.com/gooofy/zamia-ai) - Open source AI system.
+- [OpenAristotle](https://github.com/SergiuDeveloper/OpenAristotle) - Open neurosymbolic knowledge base where LLMs write Wikipedia as Prolog facts and SWI-Prolog, also running as WebAssembly in the browser, does all the reasoning.
 
 ## Build Systems
 
