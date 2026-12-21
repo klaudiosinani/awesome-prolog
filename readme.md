@@ -83,6 +83,7 @@
 - [condition](https://github.com/mndrix/condition) - Common Lisp-like condition system.
 - [function_expansion](https://github.com/mndrix/function_expansion) - Function-like macros.
 - [fsyntax](http://ciao-lang.org/ciao/build/doc/ciao.html/fsyntax_doc.html) - Ciao functional syntax.
+- [grasp](https://github.com/GidiGumDrop/grasp) - Fast Rust static checker that uses declarative `.lp` logic rules to enforce repo-specific rules and guide coding agents across Python, Rust, TypeScript/JS, and Go.
 
 ## IDE
 
